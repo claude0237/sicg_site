@@ -1,0 +1,357 @@
+/* =============================
+   VARIABLES & RESET
+============================= */
+:root {
+  --rouge-sicg: #556AF2;
+  --jaune-sicg: #FFD100;
+  --vert-sicg: #007A33;
+  --bleu-sicg: #1E2A45;
+  --blanc: #ffffff;
+  --bleu-sicg-clair: #251AA1;
+  --blanc-bleute: #f5f8fc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--blanc-bleute);
+  color: var(--blanc);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: #004080;
+}
+
+/* =============================
+   HEADER & FOOTER
+============================= */
+
+footer {
+  background: #232B61;
+  color: var(--blanc);
+  padding: 1rem;
+  text-align: center;	
+}
+
+footer p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--jaune-sicg);
+}
+
+/* =============================
+   NAVIGATION
+============================= */
+nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #232B61;
+  padding: 0.5rem 1rem;
+}
+
+.logo {
+  height: 50px;
+}
+
+.slogan {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e0e0e0;
+  animation: sloganFadeZoom 2s ease-in-out forwards;
+}
+
+.menu-links a {
+  color: #FFD100;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+.menu-links a:hover {
+  text-decoration: underline;
+}
+
+@keyframes sloganFadeZoom {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+.menu-links a:focus {
+  background: #0055aa;	
+}
+
+/* Animation slogan */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =============================
+   MAIN CONTENT
+============================= */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* =============================
+   SLIDER
+============================= */
+.slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  margin-bottom: 2rem;
+  max-height: 500px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.slide {
+  min-width: 100%;
+  user-select: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.slider-nav {
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+}
+
+.slider-nav button {
+  background: rgba(0,0,0,0.4);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.slider-nav button:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+/* =============================
+   PRODUITS
+============================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.product {
+  position: relative;
+  padding: 2rem;
+  border-radius: 8px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.product h3,
+.product p,
+.product a {
+  position: relative;
+  z-index: 2;
+}
+
+.product .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+/*  Couleurs overlay 
+.product.mousse .overlay {
+  background: linear-gradient(180deg, rgba(255,223,0,0.55), rgba(0,0,0,0.55));
+}
+
+.product.matelas .overlay {
+  background: linear-gradient(180deg, rgba(0,120,212,0.55), rgba(0,0,0,0.55));
+}
+
+.product.toles .overlay {
+  background: linear-gradient(180deg, rgba(220,0,0,0.55), rgba(0,0,0,0.55));
+} */
+
+/* Images */
+.product.mousse {
+  background-image: url("images/mousses.jpg");
+}
+
+.product.matelas {
+  background-image: url("images/matelas.jpg");
+}
+
+.product.toles {
+  background-image: url("images/toles.jpg");
+}
+
+/* =============================
+   CTA BUTTON
+============================= */
+.btn-cta {
+  display: inline-block;
+  background: var(--jaune-sicg);
+  color: #003366;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(255,204,0,0.7);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-cta:hover {
+  background: #e6b800;
+  box-shadow: 0 3px 10px rgba(85,106,242,0.9);
+}
+
+section {
+  padding: 1rem 1rem; /* espace interne (haut/bas et côtés) */
+  margin-bottom: 1rem; /* espace entre les sections */
+}
+
+section:last-of-type {
+  margin-bottom: 0; /* pas de marge après la dernière section */
+}
+
+/* =============================
+   FORMULAIRE CONTACT
+============================= */
+form {
+  background: white;
+  padding: 1rem 1.5rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(85,0,0,0.1);
+  max-width: 480px;
+}
+
+form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #004080;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+  font-size: 1rem;
+}
+
+form textarea {
+  min-height: 100px;
+}
+
+form button {
+  margin-top: 1.5rem;
+  background: #232B61;
+  color: white;
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+form button:hover {
+  background: #002d5a;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media(max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .slogan {
+    order: 2;
+    margin: 10px 0;
+  }
+
+  .menu-links {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    order: 3;
+  }
+
+  .menu-links a {
+    padding: 0.8rem 0;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .menu-links a:first-child {
+    border-top: none;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+  }
+}

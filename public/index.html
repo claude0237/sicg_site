@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="SICG Cameroun - Production de mousse, fabrication de matelas et vente de tôles à Douala Bonaberi" />
+<title>SICG Cameroun</title>
+<link rel="stylesheet" href="styles.css" />
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+
+
+
+<nav aria-label="Menu principal">
+  <img src="images/logo.png" alt="Logo SICG" class="logo">
+
+  <h2 class="slogan">Le Confort sur mesure</h2>
+
+  <div class="menu-links">
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <section id="accueil" aria-label="Section accueil">
+    <div class="slider" aria-roledescription="carousel" aria-label="Images des produits et usine">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="images/mousse1.jpeg" alt="Mousses de haute qualité"/></div>
+		<div class="slide"><img src="images/mousse2.jpeg" alt="Mousses de haute qualité"/></div>
+		<div class="slide"><img src="images/mousse3.jpeg" alt="Mousses de haute qualité"/></div>
+		<div class="slide"><img src="images/mousse4.jpeg" alt="Mousses de haute qualité"/></div>
+<!-- 		<div class="slide"><img src="images/mousse5.jpeg" alt="Mousses de haute qualité"/></div>
+		<div class="slide"><img src="images/mousse6.jpeg" alt="Mousses de haute qualité"/></div> -->
+      </div>
+      <div class="slider-nav">
+        <button aria-label="Image précédente" id="prevBtn">&#10094;</button>
+        <button aria-label="Image suivante" id="nextBtn">&#10095;</button>
+      </div>
+    </div>
+    <h2 style="color: #004080;">Bienvenue chez SICG Cameroun</h2>
+    <p style="color: #004080;">
+      SICG Cameroun (Société Industrielle de Commerce Général) est spécialisée dans la production de mousses de haute qualité, la fabrication de matelas confortables, et la vente de tôles de construction résistantes. Située à Douala, Bonaberi, dans la zone industrielle, notre mission est d’offrir des produits durables et adaptés aux besoins de nos clients.
+    </p>
+    <a href="#contact" class="btn-cta" role="button">Demander un devis</a>
+  </section>
+
+  <section id="apropos" aria-label="Section à propos">
+    <h2 style="color: #004080;">À propos</h2>
+    <p style="color: #004080;">
+      Basée à Douala, précisément à Bonaberi dans la zone industrielle, SICG Cameroun est un acteur clé de l'industrie locale, offrant des produits fiables et un service client de qualité. Nous travaillons en étroite collaboration avec nos partenaires pour garantir la satisfaction de nos clients.
+    </p>
+  </section>
+
+  <section id="produits" aria-label="Section produits">
+  <h2 style="color: #004080;">Nos Produits</h2>
+  <div class="products">
+    
+    <article class="product mousse" tabindex="0">
+      <div class="overlay"></div>
+      <h3>Mousses</h3>
+      <p>Mousses de qualité supérieure pour literie et ameublement, offrant confort et longévité.</p>
+      <a href="#contact" class="btn-cta" role="button">Demander un devis</a>
+    </article>
+    
+    <article class="product matelas" tabindex="0">
+      <div class="overlay"></div>
+      <h3>Matelas</h3>
+      <p>Matelas ergonomiques conçus pour un sommeil réparateur et un soutien optimal.</p>
+      <a href="#contact" class="btn-cta" role="button">Demander un devis</a>
+    </article>
+    
+    <article class="product toles" tabindex="0">
+      <div class="overlay"></div>
+      <h3>Tôles de construction</h3>
+      <p>Tôles robustes et résistantes pour vos projets de construction et rénovation.</p>
+      <a href="#contact" class="btn-cta" role="button">Demander un devis</a>
+    </article>
+
+  </div>
+</section>
+
+  <section id="contact" aria-label="Section contact">
+    <h2 style="color: #004080;">Contactez-nous</h2>
+    <p style="color: #004080;">Email : <a href="mailto:claudenkoma@gmail.com">claudenkoma@gmail.com</a></p>
+    <p style="color: #004080;">Téléphone : +237 6 XX XX XX XX</p>
+    <p style="color: #004080;">Adresse : Zone Industrielle, Bonaberi - Douala, Cameroun</p>
+    <form id="contactForm" novalidate>
+      <label for="name">Nom :</label>
+      <input type="text" id="name" name="name" required placeholder="Votre nom" />
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" required placeholder="Votre email" />
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" required placeholder="Votre message"></textarea>
+      <button type="submit">Envoyer</button>
+      <p id="formMessage" role="alert" aria-live="polite" style="margin-top:1rem;color:#004080;"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 SICG Cameroun. Tous droits réservés.</p>
+  <p>
+    <a href="#" aria-label="Page Facebook">Facebook</a> |
+    <a href="#" aria-label="Page Twitter">Twitter</a> |
+    <a href="#" aria-label="Page LinkedIn">LinkedIn</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
